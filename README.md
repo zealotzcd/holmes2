@@ -22,7 +22,7 @@
 * 查看 [福尔摩斯2_玫瑰纹身_人物关系图.png](福尔摩斯2_玫瑰纹身_人物关系图.png) 快速理清五大阵营与关键人物因果链。
 
 ### 2.2 运行飞镖自动脚本（`darts_bot`）
-1. 安装 Python 3.10+ 依赖：`pip install pillow numpy pywin32`
+1. 安装 Python 3.10+ 依赖：`pip install -r darts_bot/requirements.txt`
 2. 在 DOSBox-X 中进入酒馆飞镖并开局（停在福尔摩斯蓝色回合）。
 3. 双击 [darts_bot/start_bot.bat](darts_bot/start_bot.bat) 选择模式（`1=301 / 2=501 / 3=Cricket`），切回游戏窗口按 **`F8`** 启动（`F8` 暂停/恢复，`F9` 强制退出）。
 4. 完整策略说明与参数参考见 [darts_bot/README.md](darts_bot/README.md)。
@@ -36,6 +36,7 @@
 ```text
 Holmes2/
 ├── Holmes2-logo.png                         # 项目题图
+├── LICENSE                                  # MIT 开源协议
 ├── README.md                                # 本文档（项目总入口）
 ├── 福尔摩斯2_玫瑰纹身_小说体攻略.md           # 华生手记原汁原味小说体全流程攻略
 ├── 福尔摩斯2_玫瑰纹身_人物关系图.md           # 人物关系图（Mermaid + ASCII + 速查表）
@@ -43,9 +44,17 @@ Holmes2/
 ├── 维吉尔给糖卡关Bug分析与修复记录.md         # 原版脚本死锁分析与存档修复指南
 └── darts_bot/                               # DOSBox-X 飞镖自动脚本子项目
     ├── README.md                            # 飞镖机器人详细文档
+    ├── requirements.txt                     # Python 依赖清单
     ├── play_darts_holmes.py                 # 自动投镖主程序
     ├── start_bot.bat                        # 自动投镖一键启动
     ├── record_darts.py                      # 辅助录制脚本
     ├── start_record.bat                     # 录制工具一键启动
     └── prt/                                 # 胜利实机截图展示
 ```
+
+---
+
+## 4. 免责与版权声明
+
+* 本仓库为非官方怀旧交流与技术研究资料，**不包含任何游戏本体文件**；游戏《福尔摩斯2：玫瑰纹身》的名称、Logo、画面截图及原版剧情对白版权均归原版权方所有。
+* `darts_bot` 仅通过屏幕识别与模拟按键辅助单机 DOSBox-X 小游戏，不修改游戏内存，按 [MIT License](LICENSE) 开源，使用风险自负。
